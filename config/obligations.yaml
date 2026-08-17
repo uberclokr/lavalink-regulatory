@@ -1,0 +1,28 @@
+# Recurring regulatory obligations tracked on the dashboard calendar.
+# The two FCC semiannual data filings are built in (the app compiles their
+# materials); add further recurring obligations here — state filings, fee
+# payments, renewals — and they appear in the deadline tracker.
+#
+# cadence: semiannual entries use the BDC/477 cycle (as-of Jun 30 -> due
+# Sep 1; as-of Dec 31 -> due Mar 1). annual entries take month/day.
+
+obligations:
+  - id: bdc
+    name: "FCC BDC availability filing"
+    cadence: semiannual
+    compiled: true                # materials produced by this app
+    url: https://bdc.fcc.gov/
+
+  - id: form477
+    name: "FCC Form 477 subscription data"
+    cadence: semiannual
+    compiled: true
+    url: https://us-fcc.app.box.com/  # filed via the FCC 477 filing interface
+
+  # Examples (uncomment and adjust):
+  # - id: fcc-reg-fee
+  #   name: "FCC annual regulatory fee"
+  #   cadence: annual
+  #   month: 9
+  #   day: 30
+  #   url: https://www.fcc.gov/licensing-databases/fees

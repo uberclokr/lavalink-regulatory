@@ -1,0 +1,13 @@
+# Local configuration and secrets — never commit
+config/config.yaml
+.env
+
+# Generated / downloaded data
+data/filings/
+data/tracts/
+data/cache/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/

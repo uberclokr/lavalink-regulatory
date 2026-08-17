@@ -1,0 +1,78 @@
+# Canonical service plan registry — the single source of truth for plan
+# speeds, pricing, and latency. The BDC/477 filed speeds derive from this
+# file (max advertised per tier); keep any marketing material in sync with it.
+#
+# Advertised speeds are guaranteed and non-variable; latency is to network edge.
+
+plans:
+  - id: ruby-25
+    name: Ruby 25/5
+    tier: baseline                # service family: 5 GHz airMax/LTU
+    price_usd: 45.00
+    install_usd: 99
+    down_mbps_advertised: "25"
+    down_mbps_max: 25
+    up_mbps_advertised: "5"
+    up_mbps_max: 5
+    latency_ms: "10-30"
+    crm_match: ["ruby 25"]
+
+  - id: ruby-50
+    name: Ruby 50/10
+    tier: baseline
+    price_usd: 60.00
+    install_usd: 99
+    down_mbps_advertised: "50"
+    down_mbps_max: 50
+    up_mbps_advertised: "10"
+    up_mbps_max: 10
+    latency_ms: "10-30"
+    crm_match: ["ruby 50"]
+
+  - id: ruby-100
+    name: Ruby 100/20
+    tier: baseline
+    price_usd: 80.00
+    install_usd: 99
+    down_mbps_advertised: "100"   # the BDC 100/20 tier
+    down_mbps_max: 100
+    up_mbps_advertised: "20"
+    up_mbps_max: 20
+    latency_ms: "10-30"
+    crm_match: ["ruby 100"]
+
+  - id: ruby-wave
+    name: Ruby Wave 300/50
+    tier: wave                    # service family: 60 GHz Wave sites only
+    price_usd: 110.00
+    install_usd: 99
+    down_mbps_advertised: "300"
+    down_mbps_max: 300
+    up_mbps_advertised: "50"
+    up_mbps_max: 50
+    latency_ms: "3-6"
+    crm_match: ["ruby wave", "wave 300"]
+
+  # ---- legacy / grandfathered plans -------------------------------------
+  # Not currently advertised: counted in Form 477 subscriptions at their
+  # subscribed speeds, but excluded (legacy: true) from the max-advertised
+  # speeds filed with the BDC availability polygons.
+
+  - id: ruby-legacy
+    name: Ruby Legacy 15/3 (grandfathered)
+    tier: baseline
+    legacy: true                  # closed to new signups
+    price_usd: 35.00
+    down_mbps_advertised: "15"
+    down_mbps_max: 15
+    up_mbps_advertised: "3"
+    up_mbps_max: 3
+    latency_ms: "10-30"
+    crm_match: ["ruby legacy", "legacy 15"]
+
+# Shared plan facts (all plans; used by Broadband Facts label generation).
+common:
+  monthly_fees_usd: 0
+  etf_usd: 0
+  data_cap: none
+  contract: none

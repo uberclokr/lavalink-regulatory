@@ -1,0 +1,41 @@
+# Lavalink Regulatory — example configuration.
+# Copy to config/config.yaml (gitignored) and edit. Secrets should come from
+# the environment instead: UISP_CRM_KEY, SPECTMAP_TOKEN, SPECTMAP_URL,
+# REGULATORY_TOKEN.
+
+spectmap:
+  url: http://127.0.0.1:8080     # your SpectMap instance
+  token: ""                      # or env SPECTMAP_TOKEN
+  timeout_s: 900                 # first footprint compute can take minutes
+
+uisp_crm:
+  url: https://crm.rubyvalley.example
+  app_key: ""                    # or env UISP_CRM_KEY (X-Auth-App-Key)
+  verify_ssl: true
+  subscription_statuses: [1]     # UCRM: 1 = active (add 3 for suspended)
+
+provider:
+  name: "Ruby Valley Wireless"
+  service_area: "the Ruby Valley area of central Nevada"  # prose used in the methodology doc
+  frn: ""                        # FCC Registration Number
+  provider_id: ""                # BDC provider ID
+  contact_name: ""
+  contact_email: "support@rubyvalley.example"
+  contact_phone: "(775) 555-0128"
+
+engineer:
+  name: ""                       # certifying qualified engineer
+  title: ""
+  qualifications: ""             # one-paragraph qualifications summary
+
+filing:
+  technology_code: 70            # unlicensed fixed wireless
+  business_residential_code: "X" # R | B | X
+  low_latency: true
+  simplify_m: 15                 # coverage polygon simplification (meters)
+
+server:
+  host: 127.0.0.1                # bind loopback or a private/VPN interface — NEVER a public one
+  port: 8082
+  debug: false
+  api_token: ""                  # or env REGULATORY_TOKEN

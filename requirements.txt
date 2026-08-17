@@ -1,0 +1,10 @@
+# Core
+flask>=2.3
+requests>=2.31
+PyYAML>=6.0
+
+# TIGER tract shapefile conversion (tools/fetch_tiger.py only)
+pyshp>=2.3
+
+# Development
+pytest>=7.4

@@ -1,0 +1,354 @@
+[
+ {
+  "id": 1001,
+  "clientId": 1,
+  "name": "Ruby 100/20",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1002,
+  "clientId": 2,
+  "name": "Ruby 25/5",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1003,
+  "clientId": 3,
+  "name": "Ruby Wave 300/50",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1004,
+  "clientId": 4,
+  "name": "Ruby 25/5",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1005,
+  "clientId": 5,
+  "name": "Ruby 25/5",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1006,
+  "clientId": 6,
+  "name": "Ruby 100/20",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1007,
+  "clientId": 7,
+  "name": "Ruby Wave 300/50",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1008,
+  "clientId": 8,
+  "name": "Ruby 100/20",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1009,
+  "clientId": 9,
+  "name": "Ruby Legacy 15/3",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1010,
+  "clientId": 10,
+  "name": "Ruby 25/5",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1011,
+  "clientId": 11,
+  "name": "Ruby Wave 300/50",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1012,
+  "clientId": 12,
+  "name": "Ruby Legacy 15/3",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1013,
+  "clientId": 13,
+  "name": "Ruby Wave 300/50",
+  "status": 2,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": "2026-03-15T00:00:00-0700"
+ },
+ {
+  "id": 1014,
+  "clientId": 14,
+  "name": "Ruby 100/20",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1015,
+  "clientId": 15,
+  "name": "Ruby 25/5",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1016,
+  "clientId": 16,
+  "name": "Ruby 25/5",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1017,
+  "clientId": 17,
+  "name": "Ruby 100/20",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1018,
+  "clientId": 18,
+  "name": "Ruby 25/5",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1019,
+  "clientId": 19,
+  "name": "Ruby 100/20",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1020,
+  "clientId": 20,
+  "name": "Ruby Wave 300/50",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1021,
+  "clientId": 21,
+  "name": "Ruby Legacy 15/3",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1022,
+  "clientId": 22,
+  "name": "Ruby 100/20",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1023,
+  "clientId": 23,
+  "name": "Ruby 25/5",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1024,
+  "clientId": 24,
+  "name": "Ruby 25/5",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1025,
+  "clientId": 25,
+  "name": "Ruby Wave 300/50",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1026,
+  "clientId": 26,
+  "name": "Ruby 50/10",
+  "status": 2,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": "2026-03-15T00:00:00-0700"
+ },
+ {
+  "id": 1027,
+  "clientId": 27,
+  "name": "Ruby 25/5",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1028,
+  "clientId": 28,
+  "name": "Ruby 25/5",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1029,
+  "clientId": 29,
+  "name": "Ruby 50/10",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1030,
+  "clientId": 30,
+  "name": "Ruby 50/10",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1031,
+  "clientId": 31,
+  "name": "Ruby 25/5",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1032,
+  "clientId": 32,
+  "name": "Ruby 50/10",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1033,
+  "clientId": 33,
+  "name": "Ruby Legacy 15/3",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1034,
+  "clientId": 34,
+  "name": "Ruby Wave 300/50",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1035,
+  "clientId": 35,
+  "name": "Ruby 100/20",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1036,
+  "clientId": 36,
+  "name": "Ruby 100/20",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1037,
+  "clientId": 37,
+  "name": "Ruby 50/10",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1038,
+  "clientId": 38,
+  "name": "Ruby 25/5",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1039,
+  "clientId": 39,
+  "name": "Ruby Legacy 15/3",
+  "status": 2,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": "2026-03-15T00:00:00-0700"
+ },
+ {
+  "id": 1040,
+  "clientId": 40,
+  "name": "Ruby 100/20",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1041,
+  "clientId": 41,
+  "name": "Ruby Wave 300/50",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1042,
+  "clientId": 42,
+  "name": "Ruby 100/20",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1043,
+  "clientId": 43,
+  "name": "Ruby 25/5",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ },
+ {
+  "id": 1044,
+  "clientId": 44,
+  "name": "Ruby Wave 300/50",
+  "status": 1,
+  "activeFrom": "2024-05-01T00:00:00-0700",
+  "activeTo": null
+ }
+]

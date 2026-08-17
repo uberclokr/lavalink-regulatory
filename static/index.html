@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regulatory — FCC BDC + Form 477 Compiler</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="/static/css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛️</text></svg>">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <header id="brand">
+      <div class="logo">🏛️</div>
+      <div>
+        <h1>Regulatory</h1>
+        <p id="subtitle">loading…</p>
+      </div>
+      <div id="header-actions">
+        <button id="compile-btn" title="Compile the filing bundle for the current cycle">Compile</button>
+        <button id="refresh-btn" title="Refresh">⟳</button>
+      </div>
+    </header>
+
+    <div id="stats-row">
+      <div class="stat"><span id="stat-days">–</span><label>Days to file</label></div>
+      <div class="stat"><span id="stat-subs">–</span><label>Subscribers</label></div>
+      <div class="stat"><span id="stat-area">–</span><label>km² filed</label></div>
+      <div class="stat"><span id="stat-qa">–</span><label>QA flags</label></div>
+    </div>
+
+    <div id="cycle-banner"></div>
+    <div id="qa-alert" hidden></div>
+    <div id="deadlines"></div>
+
+    <nav id="tabs">
+      <button class="tab active" data-tab="checklist">Checklist</button>
+      <button class="tab" data-tab="artifacts">Artifacts</button>
+      <button class="tab" data-tab="qa">QA</button>
+      <button class="tab" data-tab="plans">Plans</button>
+    </nav>
+
+    <div id="checklist" class="tab-panel active"></div>
+    <div id="artifacts" class="tab-panel"></div>
+    <div id="qa" class="tab-panel"></div>
+    <div id="plans" class="tab-panel"></div>
+  </aside>
+
+  <main id="map-wrap">
+    <div id="map"></div>
+    <div id="layer-chips">
+      <button class="chip active" data-layer="baseline">Baseline</button>
+      <button class="chip active" data-layer="wave">Wave</button>
+      <button class="chip active" data-layer="subs">Subscribers</button>
+    </div>
+    <div id="compile-banner" hidden>
+      <span class="spinner"></span>
+      <span id="compile-step">compiling…</span>
+    </div>
+    <div id="toast"></div>
+  </main>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="/static/js/app.js"></script>
+</body>
+</html>
